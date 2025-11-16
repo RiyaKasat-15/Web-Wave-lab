@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books - Peaceful Reads</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container-header">
+    <h1>Peaceful Reads</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="books-section">
+  <!-- Category Buttons -->
+  <div id="filter-bar">
+    <button class="active" onclick="filterBooks('All', event)">All</button>
+    <button onclick="filterBooks('Philosophy', event)">Philosophy & Humanity</button>
+    <button onclick="filterBooks('Biography', event)">Biographies</button>
+    <button onclick="filterBooks('Peace', event)">Gratitude & Inner Peace</button>
+    <button onclick="filterBooks('Devotional', event)">Devotional</button>
+    <button onclick="filterBooks('Bachchan', event)">Harivansh Rai Bachchan</button>
+  </div>
+
+  <!-- Search Bar -->
+  <div id="search-bar">
+    <input type="text" id="searchInput" placeholder="Search by title or author..." onkeyup="searchBooks()">
+  </div>
+
+  <!-- Books Grid -->
+  <div class="container" id="book-container"></div>
+</section>
+
+<!-- Cart -->
+<div class="cart" id="cart">
+  <h2>Cart <span class="cart-count" id="cart-count">0</span></h2>
+  <div id="cart-items"></div>
+  <button class="checkout-btn" onclick="openBookingForm()">Book Selected Books</button>
+</div>
+
+<!-- Booking Form -->
+<div class="overlay" id="overlay"></div>
+<div class="booking-form" id="booking-form">
+  <h3>Booking Form</h3>
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="email" id="email" placeholder="Your Email" required>
+  <input type="tel" id="phone" placeholder="Your Phone Number" required>
+  <button onclick="confirmBooking()">Confirm Booking</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
